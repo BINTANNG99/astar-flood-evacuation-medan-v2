@@ -1,0 +1,25 @@
+PERBANDINGAN HASIL: SIMULASI MANUAL vs DATA SAR SENTINEL-1
+Sumber SAR  : Sentinel-1 GRD, Band VV, 25-30 November 2025
+Threshold   : VV < -15 dB (standar flood mapping)
+Titik SAR   : 126 sampel, radius zona 500m
+Node SAR    : 522 persimpangan tergenang
+Edge SAR    : 1204 ruas jalan terblokir (1.2% jaringan)
+
+Lokasi Banjir                       Manual (Sk.C)      SAR Real
+----------------------------------------------------------------------
+  Kampung Lalang - Medan Sunggal      0.80 km            0.53 km        
+  Brigjend Katamso - Medan Maimun     Terkepung          1.94 km        
+  Gaperta Ujung - Medan Helvetia      1.20 km            0.72 km        
+  Jalan Pancing - Medan Tembung       5.47 km            5.52 km        
+  Medan Marelan - Kawasan Utara       7.21 km            7.12 km        
+  Terminal Amplas - Medan Amplas      9.03 km            8.31 km        
+  Sei Mati - Medan Maimun             5.71 km            2.37 km        
+  Tanjung Mulia - Medan Deli          5.86 km            5.97 km        
+----------------------------------------------------------------------
+Rute berhasil   : 7/8 (manual)  vs  8/8 (SAR)
+Rata-rata jarak : 5.04 km (manual)  vs  4.06 km (SAR)
+
+Kesimpulan:
+Data SAR Sentinel-1 menghasilkan deteksi zona banjir yang lebih akurat
+dibanding simulasi manual. Seluruh 8 titik banjir berhasil ditemukan
+rutenya, termasuk Brigjend Katamso yang sebelumnya terkepung total.

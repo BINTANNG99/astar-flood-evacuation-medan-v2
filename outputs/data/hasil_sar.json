@@ -1,0 +1,58 @@
+[
+  {
+    "asal": "Kampung Lalang - Medan Sunggal",
+    "posko": "Kantor Camat Medan Sunggal",
+    "jarak_km": 0.5298702278372694,
+    "jumlah_node": 16,
+    "status": "berhasil"
+  },
+  {
+    "asal": "Brigjend Katamso - Medan Maimun",
+    "posko": "Kantor Camat Medan Maimun",
+    "jarak_km": 1.9366862299085188,
+    "jumlah_node": 21,
+    "status": "berhasil"
+  },
+  {
+    "asal": "Gaperta Ujung - Medan Helvetia",
+    "posko": "Kantor Camat Medan Helvetia",
+    "jarak_km": 0.7180811107601396,
+    "jumlah_node": 14,
+    "status": "berhasil"
+  },
+  {
+    "asal": "Jalan Pancing - Medan Tembung",
+    "posko": "Masjid Raya Al-Mashun",
+    "jarak_km": 5.517302548590244,
+    "jumlah_node": 79,
+    "status": "berhasil"
+  },
+  {
+    "asal": "Medan Marelan - Kawasan Utara",
+    "posko": "Kantor Camat Medan Helvetia",
+    "jarak_km": 7.124830079831734,
+    "jumlah_node": 82,
+    "status": "berhasil"
+  },
+  {
+    "asal": "Terminal Amplas - Medan Amplas",
+    "posko": "Kantor Camat Medan Maimun",
+    "jarak_km": 8.310577458335684,
+    "jumlah_node": 112,
+    "status": "berhasil"
+  },
+  {
+    "asal": "Sei Mati - Medan Maimun",
+    "posko": "Kantor Camat Medan Maimun",
+    "jarak_km": 2.366005054544071,
+    "jumlah_node": 24,
+    "status": "berhasil"
+  },
+  {
+    "asal": "Tanjung Mulia - Medan Deli",
+    "posko": "Masjid Raya Al-Mashun",
+    "jarak_km": 5.96718034435524,
+    "jumlah_node": 92,
+    "status": "berhasil"
+  }
+]
