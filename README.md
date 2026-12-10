@@ -234,3 +234,9 @@ Founder, MINDBYTE — End-to-End AI Development
 ## License
 
 This project is licensed under the MIT License.
+
+## Merged experiments
+
+Related experiments from earlier repositories were consolidated here. Each is preserved with its full commit history on its own branch:
+
+- [`merged/astar-flood-evacuation-medan`](https://github.com/BINTANNG99/astar-flood-evacuation-medan-v2/tree/merged/astar-flood-evacuation-medan), formerly `BINTANNG99/astar-flood-evacuation-medan`
